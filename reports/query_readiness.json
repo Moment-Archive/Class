@@ -1,0 +1,142 @@
+{
+  "val": {
+    "queries": 33885,
+    "answers": 116107,
+    "answers_in_candidates": 1.0,
+    "answer_equals_seed": 0,
+    "queries_without_answer": 0,
+    "seed_has_audio": 1.0,
+    "seed_seen_as_train_seed": 0.9250996015936255,
+    "seed_seen_in_train_pairs": 0.928788549505681,
+    "answer_seen_in_train_pairs": 0.9341727888930038,
+    "flow_any_prior_listen": 1.0,
+    "flow_in_session": {
+      "0": 0.12580787959274015,
+      "1-4": 0.3604249667994688,
+      "5-19": 0.3534307215582116,
+      "20+": 0.16033643204957945,
+      "median": 5.0
+    },
+    "flow_has_no_future": true
+  },
+  "test": {
+    "queries": 32907,
+    "answers": 114095,
+    "answers_in_candidates": 1.0,
+    "answer_equals_seed": 0,
+    "queries_without_answer": 0,
+    "seed_has_audio": 1.0,
+    "seed_seen_as_train_seed": 0.8961922995107424,
+    "seed_seen_in_train_pairs": 0.9002947701097032,
+    "answer_seen_in_train_pairs": 0.9161663526009027,
+    "flow_any_prior_listen": 1.0,
+    "flow_in_session": {
+      "0": 0.12726775458109216,
+      "1-4": 0.3587686510468897,
+      "5-19": 0.36101741270854226,
+      "20+": 0.15294618166347584,
+      "median": 5.0
+    },
+    "flow_has_no_future": true
+  },
+  "train_material": {
+    "pairs": 14750134,
+    "seeds": 2617225,
+    "items_in_pairs": 218173,
+    "listens": 11009579,
+    "skips_under_30pct": 3639255,
+    "dislikes": 23739
+  },
+  "session_length": {
+    "all_sessions": {
+      "sessions": 2454768,
+      "listens": {
+        "mean": 18.929370107480626,
+        "p25": 4.0,
+        "median": 10.0,
+        "p75": 23.0,
+        "p90": 44.0,
+        "p99": 132.0,
+        "max": 7328
+      },
+      "organic_full_plays": {
+        "mean": 5.306861177919869,
+        "p25": 0.0,
+        "median": 1.0,
+        "p75": 6.0,
+        "p90": 15.0,
+        "p99": 52.0,
+        "max": 5419
+      },
+      "single_listen_share": 0.10551058185539326
+    },
+    "val": {
+      "query_session_listens": {
+        "mean": 25.523358418179136,
+        "p25": 8.0,
+        "median": 15.0,
+        "p75": 30.0,
+        "p90": 55.0,
+        "p99": 160.0,
+        "max": 2826
+      },
+      "query_session_organic_full_plays": {
+        "mean": 12.11302936402538,
+        "p25": 4.0,
+        "median": 7.0,
+        "p75": 14.0,
+        "p90": 26.0,
+        "p99": 77.0,
+        "max": 1185
+      },
+      "seed_position": {
+        "first_third": 0.4056367124096208,
+        "middle_third": 0.3159510107717279,
+        "last_third": 0.2784122768186513
+      },
+      "seed_candidates_per_session": {
+        "mean": 10.488652796222517,
+        "p25": 2.0,
+        "median": 6.0,
+        "p75": 12.0,
+        "p90": 24.0,
+        "p99": 73.0,
+        "max": 1065
+      }
+    },
+    "test": {
+      "query_session_listens": {
+        "mean": 25.02689397392652,
+        "p25": 8.0,
+        "median": 15.0,
+        "p75": 29.0,
+        "p90": 54.0,
+        "p99": 154.0,
+        "max": 2541
+      },
+      "query_session_organic_full_plays": {
+        "mean": 12.000729328106482,
+        "p25": 4.0,
+        "median": 7.0,
+        "p75": 14.0,
+        "p90": 25.0,
+        "p99": 76.0,
+        "max": 966
+      },
+      "seed_position": {
+        "first_third": 0.40690430607469535,
+        "middle_third": 0.31823016379493724,
+        "last_third": 0.2748655301303674
+      },
+      "seed_candidates_per_session": {
+        "mean": 10.415868964050203,
+        "p25": 3.0,
+        "median": 6.0,
+        "p75": 12.0,
+        "p90": 23.0,
+        "p99": 72.0,
+        "max": 951
+      }
+    }
+  }
+}

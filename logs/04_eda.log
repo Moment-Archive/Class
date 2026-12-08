@@ -1,0 +1,148 @@
+/home/deepfake/etc/recommed_system/scripts/04_eda.py:73: UserWarning: Sortedness of columns cannot be checked when 'by' groups provided
+  .join_asof(L.select("uid", "item_id", pl.col("timestamp").alias("lts")).sort("lts"),
+[1] 청취 로그 로드
+[2] 세션 분할
+[3] 기초 통계
+[4] 시드-정답 쌍 생성
+[5] 분할 통계
+[6] 같은 아티스트/앨범 비율
+[7] 오디오 임베딩 분석
+[8] 그림 저장
+{
+  "likes_matched_to_listen": 0.5924878836833603,
+  "gap_pct": {
+    "p50": 145.0,
+    "p75": 220.0,
+    "p90": 400.0,
+    "p95": 2215.0,
+    "p99": 76145.0
+  },
+  "sessions_by_gap_min": {
+    "15": 3050663,
+    "30": 2454768,
+    "60": 2066745
+  },
+  "sessions": 2454768,
+  "listens_per_session_mean": 18.929370107480626,
+  "listens_per_session_median": 10.0,
+  "n_listens": 46467212,
+  "n_likes": 881456,
+  "n_dislikes": 107776,
+  "ratio_skip": 0.3299502668677432,
+  "ratio_partial": 0.07660225020601623,
+  "ratio_full": 0.5934474829262405,
+  "organic0_listen_share": 0.483428078275925,
+  "n_items": 934057,
+  "top1pct_items": 9341,
+  "top1pct_like_share": 0.5032287487974443,
+  "items_with_like": 181304,
+  "pairs_by_threshold": {
+    "70": {
+      "test_pairs": 2117512,
+      "test_seeds_with_answer": 362952
+    },
+    "80": {
+      "test_pairs": 2060862,
+      "test_seeds_with_answer": 352926
+    },
+    "90": {
+      "test_pairs": 2002429,
+      "test_seeds_with_answer": 342270
+    }
+  },
+  "answers_liked_only_share": 0.0014568569676808082,
+  "answer_k_dist": {
+    "1": 9089014,
+    "2": 8248785,
+    "3": 7532326,
+    "4": 6953561,
+    "5": 6441334,
+    "6": 5988882,
+    "7": 5581952,
+    "8": 5213673,
+    "9": 4876592,
+    "10": 4555846
+  },
+  "split": {
+    "train": {
+      "sessions": 583215,
+      "listens": 11009579,
+      "pairs": 15517797,
+      "seeds_with_answer": 2700871,
+      "sessions_with_answer": 264071,
+      "users_with_answer": 7852,
+      "unique_seed_items": 216644
+    },
+    "val": {
+      "sessions": 76802,
+      "listens": 1501340,
+      "pairs": 2143413,
+      "seeds_with_answer": 366221,
+      "sessions_with_answer": 34380,
+      "users_with_answer": 6095,
+      "unique_seed_items": 82055
+    },
+    "test": {
+      "sessions": 75171,
+      "listens": 1468784,
+      "pairs": 2060862,
+      "seeds_with_answer": 352926,
+      "sessions_with_answer": 33360,
+      "users_with_answer": 5904,
+      "unique_seed_items": 79142
+    }
+  },
+  "answers_per_seed_test_mean": 5.839360092483977,
+  "cold_answer_share_vs_train8w": 0.04453621833970445,
+  "cold_answer_share_vs_all_history": 0.017451920604096727,
+  "cold_seed_share_vs_train8w": 0.04769994303354619,
+  "same_artist_share": 0.17737879110849056,
+  "artist_mapping_item_coverage": 0.9939971543492527,
+  "same_artist_share_test": 0.1734992444908975,
+  "same_album_share": 0.08251037324932638,
+  "album_mapping_item_coverage": 0.9654731991730697,
+  "same_album_share_test": 0.08306378593035342,
+  "audio_cos": {
+    "seed_answer_mean": 0.47413918375968933,
+    "seed_answer_k1_mean": 0.5048390626907349,
+    "seed_next_skip_mean": 0.43967798352241516,
+    "seed_random_mean": 0.11874786019325256,
+    "n": 475426
+  },
+  "audio_context_excl_identical": {
+    "same_user_identical_answer_share": 0.2603717291196627,
+    "same_user_mean_excl": 0.42713379859924316,
+    "diff_users_identical_answer_share": 0.055189244254385476,
+    "diff_users_mean_excl": 0.3858273923397064
+  },
+  "audio_context": {
+    "same_seed_same_user_diff_session_mean": 0.5762919783592224,
+    "n_same_user": 378071,
+    "within_session_answers_mean": 0.4953850507736206,
+    "n_within": 2251159,
+    "same_seed_diff_users_answers_mean": 0.4197230935096741,
+    "n_across": 89329
+  },
+  "like_rate_by_ratio_bin": {
+    "0": 0.007791856439799003,
+    "5": 0.01944918266981745,
+    "10": 0.020464086555564278,
+    "15": 0.021331044394762057,
+    "20": 0.022056671672846674,
+    "25": 0.02320526452117745,
+    "30": 0.02349234905338822,
+    "35": 0.023166827421626297,
+    "40": 0.022518159197095534,
+    "45": 0.02161048512825341,
+    "50": 0.02133196745579649,
+    "55": 0.02141633352370074,
+    "60": 0.02135733429543346,
+    "65": 0.021847133123811483,
+    "70": 0.021851168885556615,
+    "75": 0.02294674960509537,
+    "80": 0.02374635932429059,
+    "85": 0.024689685427472838,
+    "90": 0.02563919084567951,
+    "95": 0.00899369632819703
+  }
+}

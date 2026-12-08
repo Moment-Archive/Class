@@ -1,0 +1,23 @@
+{
+  "audio_rank_val": {
+    "queries": 10000,
+    "answers": 34296,
+    "answer_in_audio_top10": 0.023297177513412645,
+    "answer_in_audio_top50": 0.05764520643806858,
+    "answer_in_audio_top1000": 0.18258689059948682
+  },
+  "memorization_val": {
+    "answers": 116107,
+    "same_order_pair_seen_in_train": 0.4475182374878345,
+    "either_order_pair_seen_in_train": 0.5039747818822293,
+    "both_known_but_pair_unseen": 0.3923191538839174,
+    "seed_or_answer_unknown": 0.10370606423385326
+  },
+  "direction_train": {
+    "pairs_with_10plus": 182948,
+    "share_one_direction_ge80pct": 0.5299757308087544,
+    "share_one_direction_ge80pct_if_symmetric": 0.034671054070008964,
+    "pairs_with_10plus_not_same_album": 163011,
+    "share_one_direction_ge80pct_not_same_album": 0.5384667292391311
+  }
+}
