@@ -1,0 +1,238 @@
+{
+  "A_sha256": {
+    "flat/50m/listens.parquet": {
+      "match": true
+    },
+    "flat/50m/likes.parquet": {
+      "match": true
+    },
+    "flat/50m/dislikes.parquet": {
+      "match": true
+    },
+    "flat/50m/unlikes.parquet": {
+      "match": true
+    },
+    "flat/50m/undislikes.parquet": {
+      "match": true
+    },
+    "artist_item_mapping.parquet": {
+      "match": true
+    },
+    "album_item_mapping.parquet": {
+      "match": true
+    },
+    "embeddings.parquet": {
+      "match": true
+    }
+  },
+  "B_counts": {
+    "users": {
+      "measured": 10000,
+      "official": 10000,
+      "match": true
+    },
+    "items": {
+      "measured": 934057,
+      "official": 934057,
+      "match": true
+    },
+    "listens": {
+      "measured": 46467212,
+      "official": 46467212,
+      "match": true
+    },
+    "likes": {
+      "measured": 881456,
+      "official": 881456,
+      "match": true
+    },
+    "dislikes": {
+      "measured": 107776,
+      "official": 107776,
+      "match": true
+    }
+  },
+  "C_values": {
+    "listens": {
+      "nulls": 0,
+      "exact_duplicate_rows": 225625,
+      "is_organic_values": [
+        0,
+        1
+      ],
+      "ts_min": 0,
+      "ts_max": 26000000,
+      "ts_all_multiple_of_5": true,
+      "played_ratio_min": 0,
+      "played_ratio_max": 159,
+      "played_ratio_over_100": 218145,
+      "track_length_zero": 0
+    },
+    "likes": {
+      "nulls": 0,
+      "exact_duplicate_rows": 6405,
+      "is_organic_values": [
+        0,
+        1
+      ],
+      "ts_min": 80,
+      "ts_max": 25999970,
+      "ts_all_multiple_of_5": true
+    },
+    "dislikes": {
+      "nulls": 0,
+      "exact_duplicate_rows": 248,
+      "is_organic_values": [
+        0,
+        1
+      ],
+      "ts_min": 75,
+      "ts_max": 25999945,
+      "ts_all_multiple_of_5": true
+    },
+    "unlikes": {
+      "nulls": 0,
+      "exact_duplicate_rows": 3708,
+      "is_organic_values": [
+        0,
+        1
+      ],
+      "ts_min": 250,
+      "ts_max": 25999945,
+      "ts_all_multiple_of_5": true
+    },
+    "undislikes": {
+      "nulls": 0,
+      "exact_duplicate_rows": 244,
+      "is_organic_values": [
+        0,
+        1
+      ],
+      "ts_min": 15950,
+      "ts_max": 25993175,
+      "ts_all_multiple_of_5": true
+    }
+  },
+  "D_order": {
+    "file_sorted_by_uid_ts": true,
+    "listens_in_same_ts_groups": 12956034,
+    "share": 0.27882098887275614,
+    "same_ts_groups_with_2plus_full_plays": 1251515
+  },
+  "E_embeddings": {
+    "rows": 847921,
+    "unique_ids": 847921,
+    "dim": 128,
+    "nan": 0,
+    "norm_min": 0.9999999999999996,
+    "norm_max": 1.000000000000001,
+    "coverage_of_50m_items": 0.9077829297355515,
+    "raw_rows": 7721749,
+    "raw_unique_ids": 7721749,
+    "ids_equal_expected_intersection": true,
+    "vectors_identical_to_raw": true
+  },
+  "F_mapping": {
+    "artist": {
+      "emb_items_covered": 0.9958805124534007,
+      "emb_items_with_multiple": 0.0003398750396718252
+    },
+    "album": {
+      "emb_items_covered": 0.9909673188893776,
+      "emb_items_with_multiple": 0.23195741328299982
+    }
+  },
+  "G_pairs": {
+    "file_pairs": 60915087,
+    "recomputed_pairs": 60915087,
+    "file_not_in_recompute": 0,
+    "recompute_not_in_file": 0,
+    "seed_matches_listen_row": true,
+    "full_play_only": true,
+    "all_items_have_embedding": true,
+    "sessions_total": 2454768,
+    "by_period": {
+      "train": {
+        "sessions_started": 583215,
+        "pairs": 14750134,
+        "seeds": 2617225
+      },
+      "val": {
+        "sessions_started": 76802,
+        "pairs": 2042710,
+        "seeds": 355408
+      },
+      "test": {
+        "sessions_started": 75171,
+        "pairs": 1966691,
+        "seeds": 342755
+      },
+      "cross": {
+        "sessions_started": 0,
+        "pairs": 2528,
+        "seeds": 593
+      }
+    },
+    "vs_midterm": {
+      "midterm_pairs": 64481965,
+      "removed_no_embedding": 3526231,
+      "removed_liked_only": 88049,
+      "added_dedup_order_fix": 38742,
+      "now_cross_period": 2528
+    }
+  },
+  "H_queries": {
+    "val": {
+      "queries": 33885,
+      "users": 6063,
+      "one_per_session": true,
+      "every_session_with_answer_has_query": true,
+      "row_points_to_seed_listen": true,
+      "seed_week_correct": true,
+      "answers_equal_all_pairs_of_seed": true,
+      "answers_mean": 3.4265014018002065,
+      "reselection_identical": true,
+      "midterm_queries": 33959,
+      "same_seed_as_midterm": 10272
+    },
+    "test": {
+      "queries": 32907,
+      "users": 5875,
+      "one_per_session": true,
+      "every_session_with_answer_has_query": true,
+      "row_points_to_seed_listen": true,
+      "seed_week_correct": true,
+      "answers_equal_all_pairs_of_seed": true,
+      "answers_mean": 3.467195429543866,
+      "reselection_identical": true,
+      "midterm_queries": 32975,
+      "same_seed_as_midterm": 9857
+    }
+  },
+  "I_boundary": {
+    "train_pairs_answer_outside_train_weeks": 0,
+    "val_pairs_answer_outside_val_week": 0,
+    "test_pairs_answer_outside_test_week": 0,
+    "same_ts_pair_share": 0.13190448205384653
+  },
+  "J_answers_direct": {
+    "val": {
+      "queries": 33885,
+      "answers_match": 33885,
+      "all_match": true,
+      "answers_heard_earlier_in_session": 0.07628308370727002
+    },
+    "test": {
+      "queries": 32907,
+      "answers_match": 32907,
+      "all_match": true,
+      "answers_heard_earlier_in_session": 0.07272886629563083
+    }
+  },
+  "K_output_sha256": {
+    "embeddings_50m.parquet": true,
+    "pairs.parquet": true,
+    "eval_queries_val.parquet": true,
+    "eval_queries_test.parquet": true
+  }
+}

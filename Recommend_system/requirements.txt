@@ -1,0 +1,16 @@
+# 테스트 환경: Python 3.13.13 (numpy 2.5.5 때문에 Python 3.12 이상 필요)
+#
+# PyTorch는 GPU 드라이버에 맞는 빌드를 먼저 설치한 뒤, 이 파일을 설치한다.
+#   드라이버 580 이상 (CUDA 13, 테스트한 환경):
+#     pip install torch==2.14.1 --index-url https://download.pytorch.org/whl/cu130
+#   드라이버 525 이상 (CUDA 12):
+#     pip install torch==2.14.1 --index-url https://download.pytorch.org/whl/cu126
+#   GPU 없음 (평가는 CPU로 가능, 학습은 느림):
+#     pip install torch==2.14.1 --index-url https://download.pytorch.org/whl/cpu
+# 그다음: pip install -r requirements.txt
+huggingface_hub==2.4.0
+matplotlib==3.11.2
+numpy==2.5.5
+polars==2.1.0
+pyarrow==26.0.1
+torch==2.14.1

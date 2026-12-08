@@ -1,0 +1,14 @@
+50M 곡 수: 934,057
+임베딩 다운로드 완료 (12.87 GiB, 143s)
+원본 임베딩 스키마:
+ item_id: uint32
+embed: large_list<element: double>
+  child 0, element: double
+normalized_embed: large_list<element: double>
+  child 0, element: double
+원본 행 수: 7,721,749 / row group 수: 30
+  row group 20/30  누적 보존 575,489행  (10s)
+  row group 30/30  누적 보존 847,921행  (13s)
+847,921 rows kept -> /home/deepfake/etc/recommed_system/data/processed/embeddings_50m.parquet (802.6 MiB)
+50M 곡 중 임베딩 보유 비율: 0.9078
+원본 삭제: 확인 후 `python scripts/02_filter_embeddings.py --delete-raw`

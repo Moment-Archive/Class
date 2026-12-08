@@ -1,0 +1,50 @@
+{
+  "model": "baseline1_audio",
+  "split": "val",
+  "n_queries": 33885,
+  "metrics": {
+    "recall@10": 0.02592878339668955,
+    "recall@50": 0.061503896231651874,
+    "ndcg@10": 0.018455326800081905,
+    "ndcg@50": 0.028959070750947908,
+    "artist_filter": {
+      "recall@10": 0.003609000576262901,
+      "recall@50": 0.011356373198617866,
+      "ndcg@10": 0.0023435511975811356,
+      "ndcg@50": 0.004456607184918528,
+      "n_queries": 28316
+    },
+    "cold": {
+      "recall@10": 0.04878599522404832,
+      "recall@50": 0.09977015732546705,
+      "n_queries": 2260
+    },
+    "long_tail": {
+      "recall@10": 0.02858257426412017,
+      "recall@50": 0.06603664450205693,
+      "n_queries": 22537
+    },
+    "seed_audio_sim@10": 0.9322213647850006,
+    "seed_audio_sim@50": 0.9087464073475825,
+    "diff_artist_ratio@10": 0.7043352515862477,
+    "diff_artist_ratio@50": 0.8232746052825736,
+    "reference_from_answers": {
+      "seed_audio_sim": 0.48810940120474394,
+      "diff_artist_ratio": 0.7969758824783172
+    }
+  },
+  "config": {
+    "score": "cosine(seed_audio, candidate_audio)",
+    "uses_flow": false,
+    "trained": false
+  },
+  "checks": {
+    "self_check_passed": true,
+    "score_max_diff": 6.055718326791748e-07
+  },
+  "run": {
+    "device": "cuda",
+    "batch_size": 1024,
+    "torch": "2.14.1+cu130"
+  }
+}

@@ -1,0 +1,54 @@
+{
+  "skip_share": {
+    "10": 0.26631244844214025,
+    "20": 0.30468576423306826,
+    "30": 0.3299502668677432,
+    "40": 0.3501255035486097,
+    "50": 0.36645051999246264
+  },
+  "min_count": {
+    "1": {
+      "items_kept": 461709,
+      "items_kept_with_emb": 441353,
+      "test_answer_share_below": 0.044844341833659894
+    },
+    "3": {
+      "items_kept": 228997,
+      "items_kept_with_emb": 220901,
+      "test_answer_share_below": 0.06885225696820069
+    },
+    "5": {
+      "items_kept": 169046,
+      "items_kept_with_emb": 163521,
+      "test_answer_share_below": 0.0874910595663368
+    },
+    "10": {
+      "items_kept": 109986,
+      "items_kept_with_emb": 106671,
+      "test_answer_share_below": 0.12592303608878228
+    }
+  },
+  "train_items_any": 461709,
+  "train_window": {
+    "4": {
+      "listens": 5740396,
+      "train_pairs": 8012040,
+      "test_answer_cold_share": 0.05473001103421771
+    },
+    "8": {
+      "listens": 11009579,
+      "train_pairs": 15517797,
+      "test_answer_cold_share": 0.04484434183365993
+    },
+    "16": {
+      "listens": 20213905,
+      "train_pairs": 28639570,
+      "test_answer_cold_share": 0.03857997284631387
+    },
+    "41": {
+      "listens": 43497088,
+      "train_pairs": 60277690,
+      "test_answer_cold_share": 0.033053644542914595
+    }
+  }
+}

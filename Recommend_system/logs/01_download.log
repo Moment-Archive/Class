@@ -1,0 +1,7 @@
+saved: /home/deepfake/etc/recommed_system/data/raw/flat/50m/listens.parquet  (352.0 MB, 8.6s)
+saved: /home/deepfake/etc/recommed_system/data/raw/flat/50m/likes.parquet  (6.8 MB, 2.2s)
+saved: /home/deepfake/etc/recommed_system/data/raw/flat/50m/dislikes.parquet  (0.9 MB, 2.0s)
+saved: /home/deepfake/etc/recommed_system/data/raw/flat/50m/unlikes.parquet  (2.1 MB, 2.3s)
+saved: /home/deepfake/etc/recommed_system/data/raw/flat/50m/undislikes.parquet  (0.2 MB, 1.9s)
+saved: /home/deepfake/etc/recommed_system/data/raw/artist_item_mapping.parquet  (36.5 MB, 3.9s)
+saved: /home/deepfake/etc/recommed_system/data/raw/album_item_mapping.parquet  (52.0 MB, 3.3s)
