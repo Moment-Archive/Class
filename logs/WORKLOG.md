@@ -168,3 +168,12 @@ LLM: Claude Code (Opus 5.5). 원본 대화 로그는 `~/.claude/projects/` 아�
 - docs/baseline1_코드흐름.pptx (19장): 개요 5장(요약, 파일 세 개의 역할, 전체 파이프라인, 단계 사이 데이터) / 0~7단계 10장(함수별 하는 일·이유·코드 줄 번호, 오른쪽 위 단계 표시) / 결과·예시·다음 모델·점검 질문 4장. 점검 질문의 답은 발표자 노트에.
 - 슬라이드의 수치는 프로젝트 코드 출력만 사용: metrics_val.json, load_candidates·load_queries 출력(847,921곡, 아티스트 134,879명, 인기곡 8,480곡, 콜드 곡 403,959곡, 질의 33,885개·정답 평균 3.43곡), 10_ 스크립트의 [예시] 출력(질의 0). 결과 파일은 다시 쓰지 않음(읽기 전용으로 1·2단계와 예시만 재실행).
 - 생성 도구(node, pptxgenjs)는 프로젝트 밖 임시 환경에 설치 → 프로젝트 requirements.txt·.venv 변경 없음.
+
+# 작업 로그 — GitHub 업로드 (2026-12-08, Claude Code)
+- 사용자 요청: "지금 잠시 서버 정리해야되가지고 현재 지금 recommend_system 하위의 코드들 여기다가 이렇게 git할거야"
+- 사용자 결정: 별도 저장소 + 인덱스 링크 방식, 과제 안내 자료는 포함, 중간보고서 docx·LLM 대화 원본은 제외, 커밋 작성자 "커밋은 이걸로 할게" → Moment-Archive (noreply 이메일).
+- .gitignore: data/(README_data.md만 포함), .venv/, logs/llm_raw/, report/(과제안내 정리 docx만 포함), reports/backup/ 제외.
+- Moment-Archive/Recommend_system main에 첫 커밋 05951b3 (47개 파일). GitHub API로 파일 수 47개, 제외 대상 0개 확인.
+- KNU_AI_Safety_Lab 인덱스 README.md·README_ko.md에 표 한 줄과 7절 추가 (08d24d2).
+- 사용자 정정: "이건 https://github.com/Moment-Archive/Class 여기다가 넣어줘 이건 연구용이 아니라 따로 수업 과제용이라"
+  → Class 저장소에 일반 폴더 Recommend_system/으로 추가 (git subtree, 커밋 기록 유지). 연구 인덱스의 링크는 되돌림(revert).
